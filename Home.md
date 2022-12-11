@@ -1,9 +1,4 @@
 # Welcome to the OverStats wiki!
-## Maps
-Maps are sourced from StatBanana, a strategy planning tool. Coggle@ from StatBanana used to make incredibly polished high-resolution isometric maps, it was a ton of work, so definitely check them out. Here's where they host the map images:  
-https://statbanana.com/images  
-https://overwatch.statbanana.com/images (legacy)
-
 ## Working with Images
 ### SVG
 Use the instruction and amazing tool from this [StackOverflow post](https://stackoverflow.com/a/59094661) to process and save an SVG from the web:  
@@ -17,4 +12,19 @@ Use the instruction and amazing tool from this [StackOverflow post](https://stac
 Then, use Android Studio's built-in tool to convert your downloaded SVG into an [vector drawable](https://developer.android.com/develop/ui/views/graphics/vector-drawable-resources) (a XML file).
 ### PNG and WEBP
 Convert all PNG to WEBP using Android Studio's build-in tool. 
+
+## Sourcing Assets
+### Maps
+Maps are sourced from StatBanana, a strategy planning tool. Coggle@ from StatBanana used to make incredibly polished high-resolution isometric maps, it was a ton of work, so definitely check them out. Here's where they host the map images:  
+https://statbanana.com/images  
+https://overwatch.statbanana.com/images (legacy)
+
+### Hero Portraits
+Two ways:  
+1. Screenshot the scoreboard (Tab) in Practice Range.
+2. Download images from official site for [Overwatch patch notes](https://overwatch.blizzard.com/en-us/news/patch-notes/).
+
+### Hero Abilities
+Official site and [wiki](https://overwatch.fandom.com/wiki/Overwatch_Wiki).
+
 
