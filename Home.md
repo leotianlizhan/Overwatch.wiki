@@ -27,4 +27,5 @@ Two ways:
 ### Hero Abilities
 Official site and [wiki](https://overwatch.fandom.com/wiki/Overwatch_Wiki).
 
-
+### Player Portraits
+Potentially use "https://blzgdapipro-a.akamaihd.net/game/unlocks/0x025000000000114C.png", studying https://ow-api.com/docs/#complete-stats rn.
